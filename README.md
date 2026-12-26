@@ -28,7 +28,7 @@ If you want to keep up with changes to these skills, and any new ones I create, 
 
 A plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.
 
-### 1. Get the skills
+### 1. Get this skills
 
 <details>
 <summary><strong>Claude Code</strong></summary>
